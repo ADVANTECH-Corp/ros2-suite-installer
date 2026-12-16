@@ -4,13 +4,15 @@
       "version": "2.1.0",
       "recommended": false,
       "archive_url": "https://iedgeblob.blob.core.windows.net/robotic-suite-public/robotic_suite_v2/adv-robotic-suite-installer-2.1.0-beta.tar.gz",
-      "md5_url": "https://iedgeblob.blob.core.windows.net/robotic-suite-public/robotic_suite_v2/adv-robotic-suite-installer-2.1.0-beta.tar.gz.md5"
+      "md5_url": "https://iedgeblob.blob.core.windows.net/robotic-suite-public/robotic_suite_v2/adv-robotic-suite-installer-2.1.0-beta.tar.gz.md5",
+      "release_note": "https://docs.robotic-suite.advantech.com/docs/Software/release-note/88-2.1.0"
     },
     {
       "version": "2.2.0",
       "recommended": true,
       "archive_url": "https://iedgeblob.blob.core.windows.net/robotic-suite-public/robotic_suite_v2/adv-robotic-suite-installer-2.1.1.tar.gz",
-      "md5_url": "https://iedgeblob.blob.core.windows.net/robotic-suite-public/robotic_suite_v2/adv-robotic-suite-installer-2.1.1.tar.gz.md5"
+      "md5_url": "https://iedgeblob.blob.core.windows.net/robotic-suite-public/robotic_suite_v2/adv-robotic-suite-installer-2.1.1.tar.gz.md5",
+      "release_note": "https://docs.robotic-suite.advantech.com/docs/Software/release-note/87-2.2.0"
     }
   ]
 }
